@@ -17,13 +17,13 @@ tecnologias:
     - nombre: "MySQL"
       icono: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
 ---
-## **Software para asignación horarios de estudiantes y profesores en universidades o colegios, etc.**
-El software se hizo para mejorar las habilidades de programación orientada a objetos y reforzar los conocientos en MySQL.
+## **Plataforma para la gestión de horarios, docentes y estudiantes en instituciones educativas.**
+Sistema de escritorio desarrollado bajo el paradigma de programación orientada a objetos (POO) en Java con persistencia relacional en MySQL, diseñado para centralizar los procesos administrativos y garantizzar la integridad de los registros académicos. 
 <!--more-->
-Básicamente el sistema tiene varias funcionalides como: agregar, modificar, eliminar y listar. Dependiendo del tipo de rol del sistema pueden tener restricciones los usuarios, ejemplo: el rol administrador es el encargado de asignar a los profesores a los respectivos cursos que deben impartir, etc. 
+La aplicación implementa operaciones completas de gestión (CRUD) con control de acceso basado en roles para delimitar los permisos operativos de cada usuario; por ejemplo, el perfil administrador gestiona la estructura académica y asigna a los docentes los cursos y horarios correspondientes.
 
 ## Inicio de sesión
-Si el usuario o password son incorrectos el sistema indica el error.
+El módulo de autenticación valida las credenciales contra la base de datos antes de autorizar el acceso, notificando al usuario mediante mensajes de error controlados cuando el usuario o la contraseña son incorrectos.
 ![Inicio de sesión](img/sistema-gestion-academica/1.webp)
 
 ### Modalidad administrador

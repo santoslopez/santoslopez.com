@@ -40,22 +40,22 @@ Del lado del administrador se selecciona el curso y puede verse los temas princi
 
 ### Accediendo al tema
 El administrador selecciona el tema principal y dentro de cada tema hay subtemas. 
-Básicamente está interfaz es la que se muestra al usuario. 
+Básicamente esta interfaz es la que se muestra al usuario. 
 [![Listado de subtemas modo administrador](img/perseverancia/2.webp)](img/perseverancia/2.webp)
 
 ### Probando contenido del subtema
-El sitio web generá por medio de imágenes, textos, sonidos, etc. El administrador puede ver todas las respuestas. La finalidad de tener está interfaz del lado del administrador es para que pueda probar todo el contenido que será publicado al usuario.
+El sitio web genera por medio de imágenes, textos, sonidos, etc. El administrador puede ver todas las respuestas. La finalidad de tener esta interfaz del lado del administrador es para que pueda probar todo el contenido que será publicado al usuario.
 [![Seleccionar por medio de imagen la traducción de idioma maya](img/perseverancia/3.webp)](img/perseverancia/3.webp)
 
 <code>Mostrar contenido con respuesta </code>
-En está modalidad se muestra el texto al usuario con la respuesta. Esto debido que luego que el usuario le da en aceptar se le pregunta lo que se le acaba de mostrar. ¿Porque dice traduce esto al español y la palabra está en este idioma? En el usuario administrador se muestra la respuesta tal y como es, pero al usuario normal el texto cambia (Traducir del Quiché al español, traducir del español a Quiché, etc). 
+En está modalidad se muestra el texto al usuario con la respuesta. Esto debido a que luego que el usuario le da en aceptar se le pregunta lo que se le acaba de mostrar. ¿Por qué dice traduce esto al español y la palabra está en este idioma? En el usuario administrador se muestra la respuesta tal y como es, pero al usuario normal el texto cambia (Traducir del Quiché al español, traducir del español a Quiché, etc). 
 [![Repaso de lección de idiomas Mayas](img/perseverancia/4.webp)](img/perseverancia/4.webp)
 
 Del contenido mostrado al usuario es el que se le pregunta aquí. En donde debe traducir del texto en español al idioma Maya correspondiente.
 [![Repaso de lección de idiomas Mayas](img/perseverancia/5.webp)](img/perseverancia/5.webp)
 
-### Respuesta correcto y incorrecta
-El usuario cuando selecciona una respuesta incorrecta se le muestra una venta que indica que su elección del contenido no es el correcto o caso contrario el mensaje es para indicar que la respuesta está bien y el usuario acumula puntos.
+### Respuesta correcto e incorrecta
+El usuario cuando selecciona una respuesta incorrecta se le muestra una ventana que indica que su elección del contenido no es el correcto o caso contrario el mensaje es para indicar que la respuesta está bien y el usuario acumula puntos.
 
 <code>Respuesta incorrecta</code>
 [![Respuesta incorrecta](img/perseverancia/6.webp)](img/perseverancia/6.webp)
@@ -64,7 +64,7 @@ El usuario cuando selecciona una respuesta incorrecta se le muestra una venta qu
 [![Respuesta correcta](img/perseverancia/7.webp)](img/perseverancia/7.webp)
 
 ### Mensajes intermedios
-Aparecen cuando el usuario está por completar 10 respuestas correctas. Las frases de los mensajes se generán de forma aleatorio.
+Aparecen cuando el usuario está por completar 10 respuestas correctas. Las frases de los mensajes se generan de forma aleatorio.
 [![Respuesta intermedio](img/perseverancia/8.webp)](img/perseverancia/8.webp)
 
 ### <code>Usuario normal</code>
@@ -90,7 +90,7 @@ Cuando inicia sesión el usuario se muestra un mensaje para que se inscriba a al
 [![Contenido de cursos inscritos](img/perseverancia/15.webp)](img/perseverancia/15.webp)
 
 <code>Contenido bloqueado</code>
-Esto es porque el usuario debe completar todos el contenido de cada tema para avanzar al siguiente módulo o tema.
+Esto es porque el usuario debe completar todo el contenido de cada tema para avanzar al siguiente módulo o tema.
 [![Contenido de cursos inscritos](img/perseverancia/16.webp)](img/perseverancia/16.webp)
 
 ### Diploma no disponible
