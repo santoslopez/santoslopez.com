@@ -44,13 +44,33 @@ is:inline Deja este script exactamente como está, no lo optimices,
 no lo muevas de lugar 
 y no lo metas en un paquete de JavaScript global" 
 -->
-<script is:inline src="https://www.googletagmanager.com/gtag/js?id=G-YN6NYBTQV6"></script>
+<script is:inline src="https://www.googletagmanager.com/gtag/js?id=G-YN6NYBTQV6">
+
+</script>
 <script is:inline>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
   gtag('config', 'G-YN6NYBTQV6');
+
+    /* necesario para ver cuando le dan
+    click a mi Cv, Linkdin, github*/
+
+    document.addEventListener('click',(event) =>{
+        const enlace = event.target.closest('[data-track]');
+        if (!enlace) return;
+        
+        const nombreEvento = enlace.getAttribute('data-track');
+
+        if (typeof window.gtag==='function'){
+            window.gtag('event',nombreEvento,{
+                event_category: 'botones_perfil',
+                event_label: enlace.href,
+                transport_type:'beacon'
+            });
+        }
+    });
 </script>
 
     </head>

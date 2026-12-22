@@ -12,7 +12,7 @@ import GmailIcon from "../components/icons/GmailIcon.astro";
 ---
 
 <Layout TITULO_PAGINA ="Santos López"
-META_DESCRIPTION="Santos López, profesional de tecnología con pasión por el desarrollo de software. Explora mis proyectos, tecnologías y formación en Ingeniería de Sistemas Informática y Ciencias de Computación y Maestría en Tecnologías de la Información.">
+META_DESCRIPTION="Santos López, ingeniero de sistemas y desarrollador de software con Maestría en Tecnologías de la Información. Explora mis proyectos, bases de datos y web.">
 
 	<section class="profile content-width">
 		<img src="/santoslopez.webp" alt="Santos López" class="profile-image">
@@ -29,6 +29,7 @@ META_DESCRIPTION="Santos López, profesional de tecnología con pasión por el d
     <a href="https://github.com/santoslopez"
        aria-label="GitHub"
        class="social-button github"
+       data-track="clic_github"
        target="_blank"
        rel="noopener noreferrer">
         <GithubIcon/>
@@ -37,14 +38,16 @@ META_DESCRIPTION="Santos López, profesional de tecnología con pasión por el d
 
     <a href="/contactar"
        aria-label="Email"
-       class="social-button gmail">
+       class="social-button gmail"
+       data-track="clic_contactar">
         <GmailIcon/>
         Contactar
     </a>
 
     <a href="/cv/cv-santoslopez-2026.pdf"
-       aria-label="Instagram"
+       aria-label="CV Santos López"
        class="social-button instagram"
+       data-track="clic_descargaCV"
        target="_blank"
        rel="noopener noreferrer">
         <CvIcon/>
@@ -53,6 +56,7 @@ META_DESCRIPTION="Santos López, profesional de tecnología con pasión por el d
     <a href="https://www.linkedin.com/in/lopezsantos"
        aria-label="LinkedIn"
        class="social-button linkedin"
+       data-track="clic_linkedin"
        target="_blank"
        rel="noopener noreferrer">
         <LinkedInIcon/>
@@ -69,12 +73,11 @@ META_DESCRIPTION="Santos López, profesional de tecnología con pasión por el d
 <p>
   Desarrollo software y aplicaciones web enfocados en resolver problemas prácticos y
   optimizar procesos mediante la tecnología y los sistemas, incluyendo <a href="/software/aprendizaje-idiomas-gamificacion/">Perseverancia</a>, una plataforma
-  educativa gamificada para idiomas mayas, y <a href="/software/raspberry-pi-pico-serial-uart/">interfaz de comunicación UART para raspberry pi pico</a>.
+  educativa gamificada para aprender idiomas mayas, e <a href="/software/raspberry-pi-pico-serial-uart/">interfaz de comunicación UART para Raspberry Pi Pico</a>.
 </p>
 
 <p>
-  En la <a href="https://galileo.edu" target="_blank" rel="noopener noreferrer">Universidad Galileo</a> me gradué como ingeniero de sistemas, informática y ciencias de la computación. También
-  completé el cierre de pénsum de la Maestría en Tecnologías de la Información (promedio <em>magna cum laude</em>) a través de los posgrados en Bases de Datos y Sistemas de
+  En la <a href="https://galileo.edu" target="_blank" rel="noopener noreferrer">Universidad Galileo</a> me gradué como ingeniero de sistemas, informática y ciencias de la computación. Completé el cierre de pénsum de la Maestría en Tecnologías de la Información (promedio <em>magna cum laude</em>) a través de los posgrados en Bases de Datos y Sistemas de
   Información, actualmente en proceso de graduación.
 </p>
 
