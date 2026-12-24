@@ -160,8 +160,13 @@
    GITHUB DESHABILITADO
    ========================================================= */
 
-.project-info > button.github-disabled {
-    opacity: 0.45;
+.project-info > button.github-disabled,
+.project-links > button.github-disabled {
+    color: rgba(128, 128, 128, 0.75);
+    background: rgba(128, 128, 128, 0.04);
+    border-color: rgba(128, 128, 128, 0.15);
+    border-style: dashed;
+    opacity: 0.55;
     cursor: not-allowed;
 }
 
@@ -171,9 +176,12 @@
    ========================================================= */
 
 .project-info > a svg,
-.project-info > button svg {
+.project-info > button svg,
+.project-links > a svg,
+.project-links > button svg {
     fill: currentColor;
 }
+
 
 
 /* =========================================================

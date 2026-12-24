@@ -14,7 +14,7 @@ const {
 } = Astro.props;
 ---
 <article class="project">
-    <Image src={imagenPrevia} alt={tituloTema} class="project-image"/>
+    <Image src={imagenPrevia} alt={tituloTema} title={tituloTema} class="project-image"/>
     <div class="project-info">
         <h2><a href={`/software/${id}`}>{tituloTema}</a></h2>
         <!-- EL CSS para la fecha de publicacion aun se conserva -->

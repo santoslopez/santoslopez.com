@@ -13,7 +13,7 @@ const {
 } = Astro.props;
 ---
 <article class="blog">
-    <Image src={imagenPrevia} alt={tituloTema} class="blog-image"/>
+    <Image src={imagenPrevia} alt={tituloTema} title={tituloTema} class="blog-image"/>
     <div class="blog-info">
         <h2>
             <a href={`/blog/${id}`}>{tituloTema}</a>
@@ -26,6 +26,6 @@ const {
             }
         )}</p>
         <p>{descripcionPrevia}</p>
-        <a href={`/blog/${id}`}>Leer más</a>
+        <a href={`/blog/${id}`}>Leer másX</a>
     </div>
 </article>
