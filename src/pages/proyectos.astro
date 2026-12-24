@@ -8,11 +8,11 @@ import "../styles/project-card.css";
 
 import Layout from "../layouts/Layout.astro";
 
-import Software from "../components/SoftwareCard.astro";
+import Proyectos from "../components/ProyectosCard.astro";
 
 import { getCollection  } from "astro:content";
 
-const misProyectos = await getCollection("software");
+const misProyectos = await getCollection("proyectos");
 
 /**
  * necesario para ordener los archivos markdown por 
@@ -84,7 +84,7 @@ const proyectos = [
         </p>
 {
     misProyectos.map((proyecto) => (
-        <Software
+        <Proyectos
             id={proyecto.id}
             tituloTema={proyecto.data.tituloTema}
             fechaPublicacion={proyecto.data.fechaPublicacion}

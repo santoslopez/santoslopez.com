@@ -27,9 +27,9 @@ const blog = defineCollection({
     }),
 });
 
-const software = defineCollection({
+const proyectos = defineCollection({
     loader: glob({
-        base: "./src/content/software",
+        base: "./src/content/proyectos",
         pattern: "**/*.md",
     }),
 
@@ -54,5 +54,5 @@ const software = defineCollection({
 // hacer que astro reconozca la coleccion
 export const collections = {
     blog,
-    software
+    proyectos
 }
