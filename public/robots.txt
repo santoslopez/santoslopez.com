@@ -1,4 +1,7 @@
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /404
+
+
 Sitemap: https://santoslopez.com/sitemap.xml
 Sitemap: https://santoslopez.com/atom.xml
