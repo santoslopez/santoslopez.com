@@ -14,6 +14,7 @@ export default defineConfig({
   integrations: [sitemap({
     filter: (page) => {
       const pathname = new URL(page).pathname.replace(/\/$/, '') || '/';
+      
       if(pathname.includes('/page')) return false;
 
       if(paginasExcluidas.includes(pathname)) return false;
